@@ -1,5 +1,5 @@
 import './App.css'
-import Block from './components/Block.jsx'
+import Block from './components/block/Block.jsx'
 
 function App() {
   const blockList = [
@@ -9,14 +9,13 @@ function App() {
   ]
 
   return (
-    <>
+    <div className='blockContainer'>
     {
       blockList.map((item) => (
         <Block name={item.name} imgUrl={item.img}/>
       ))
     }
-     {/* <Mob name="React" imgUlr={reactLogo}/> */}
-    </>
+    </div>
   )
 }
 
