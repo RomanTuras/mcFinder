@@ -1,0 +1,8 @@
+.block {
+  display: flex;
+  flex-direction: column;
+  width: 160px;
+  padding: 8px 16px;
+  border: solid 1px beige;
+  border-radius: 16px;
+}
